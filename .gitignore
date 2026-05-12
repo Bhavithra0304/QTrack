@@ -1,0 +1,91 @@
+# ============================================================
+#  SmartQueue — Root .gitignore
+#  Use this when pushing the FULL project (monorepo) to Git
+# ============================================================
+
+# ── Dependencies ────────────────────────────────────────────
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# ── Environment Variables ────────────────────────────────────
+# NEVER commit secrets or credentials
+.env
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+server/.env
+client/.env
+client/.env.local
+client/.env.development
+client/.env.development.local
+client/.env.test
+client/.env.test.local
+client/.env.production
+client/.env.production.local
+
+# .env.example files are safe to commit — no real secrets
+# !client/.env.example
+
+# ── Production Builds ────────────────────────────────────────
+client/build/
+client/dist/
+
+# ── Logs ────────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ── OS & Editor Files ────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ── IDE / Editor ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*.swo
+
+# ── Testing & Coverage ───────────────────────────────────────
+coverage/
+client/coverage/
+.nyc_output/
+
+# ── Package Manager ──────────────────────────────────────────
+.pnp
+.pnp.js
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnpm-store/
+
+# ── Misc ─────────────────────────────────────────────────────
+*.tgz
+*.zip
+*.tar.gz
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.turbo/
+seed.js

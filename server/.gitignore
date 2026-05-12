@@ -1,0 +1,56 @@
+# ============================================================
+#  SmartQueue — Server .gitignore
+#  Use this when pushing ONLY the /server folder to Git
+#  (e.g. deploying backend to Render / Railway / Heroku)
+# ============================================================
+
+# ── Dependencies ────────────────────────────────────────────
+node_modules/
+
+# ── Environment Variables ────────────────────────────────────
+# CRITICAL: Never push .env — set these in your hosting dashboard
+.env
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+
+# ── Logs ────────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── OS & Editor Files ────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+Desktop.ini
+
+# ── IDE / Editor ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.sw?
+*.swp
+
+# ── Testing & Coverage ───────────────────────────────────────
+coverage/
+.nyc_output/
+
+# ── Package Manager ──────────────────────────────────────────
+.pnp
+.pnp.js
+.pnpm-store/
+
+# ── Misc ─────────────────────────────────────────────────────
+*.tgz
+*.zip
+.cache/
+
+server/seed.js

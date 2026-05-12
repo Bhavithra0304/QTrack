@@ -1,0 +1,22 @@
+.layout {
+  display: flex;
+  min-height: calc(100vh - 68px);
+  background: var(--bg-base);
+}
+
+.layout-main {
+  flex: 1;
+  padding: 2.5rem 2.5rem;
+  overflow-y: auto;
+  color: var(--text-primary);
+  min-width: 0;
+}
+
+@media (max-width: 1024px) {
+  .layout-main { padding: 2rem; }
+}
+
+@media (max-width: 768px) {
+  .layout { flex-direction: column; }
+  .layout-main { padding: 1.25rem; }
+}
